@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "source": "Sleeper API 2026 season projections, half PPR ADP",
  "players": [
   {
@@ -1754,23 +1754,6 @@
    "adp": 226.4
   },
   {
-   "name": "Jaydon Blue",
-   "team": "PHI",
-   "pos": "RB",
-   "stats": {
-    "pass_yd": 0.0,
-    "pass_td": 0.0,
-    "pass_int": 0.0,
-    "rush_yd": 289.0,
-    "rush_td": 2.0,
-    "rec": 9.0,
-    "rec_yd": 67.0,
-    "rec_td": 0.0,
-    "fum": 0.0
-   },
-   "adp": 233.1
-  },
-  {
    "name": "James Conner",
    "team": "ARI",
    "pos": "RB",
@@ -2381,6 +2364,23 @@
     "fum": 0.0
    },
    "adp": 606.8
+  },
+  {
+   "name": "Jaydn Ott",
+   "team": "KC",
+   "pos": "RB",
+   "stats": {
+    "pass_yd": 0.0,
+    "pass_td": 0.0,
+    "pass_int": 0.0,
+    "rush_yd": 63.0,
+    "rush_td": 0.0,
+    "rec": 3.0,
+    "rec_yd": 19.0,
+    "rec_td": 0.0,
+    "fum": 0.0
+   },
+   "adp": 526.7
   },
   {
    "name": "Puka Nacua",
@@ -3573,23 +3573,6 @@
    "adp": 200.9
   },
   {
-   "name": "Jauan Jennings",
-   "team": "MIN",
-   "pos": "WR",
-   "stats": {
-    "pass_yd": 0.0,
-    "pass_td": 0.0,
-    "pass_int": 0.0,
-    "rush_yd": 0.0,
-    "rush_td": 0.0,
-    "rec": 39.0,
-    "rec_yd": 487.0,
-    "rec_td": 3.0,
-    "fum": 0.0
-   },
-   "adp": 230.8
-  },
-  {
    "name": "Keenan Allen",
    "team": "SF",
    "pos": "WR",
@@ -4591,6 +4574,23 @@
     "fum": 0.0
    },
    "adp": 686.3
+  },
+  {
+   "name": "Savion Williams",
+   "team": "GB",
+   "pos": "WR",
+   "stats": {
+    "pass_yd": 0.0,
+    "pass_td": 0.0,
+    "pass_int": 0.0,
+    "rush_yd": 42.0,
+    "rush_td": 0.0,
+    "rec": 10.0,
+    "rec_yd": 118.0,
+    "rec_td": 1.0,
+    "fum": 0.0
+   },
+   "adp": 678.8
   },
   {
    "name": "Trey McBride",
