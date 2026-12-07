@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "source": "Sleeper API 2026 season projections, half PPR ADP",
  "players": [
   {
@@ -1140,6 +1140,23 @@
     "fum": 2.0
    },
    "adp": 67.8
+  },
+  {
+   "name": "J.K. Dobbins",
+   "team": "JAX",
+   "pos": "RB",
+   "stats": {
+    "pass_yd": 0.0,
+    "pass_td": 0.0,
+    "pass_int": 0.0,
+    "rush_yd": 732.0,
+    "rush_td": 6.0,
+    "rec": 26.0,
+    "rec_yd": 190.0,
+    "rec_td": 1.0,
+    "fum": 0.0
+   },
+   "adp": 83.9
   },
   {
    "name": "Tony Pollard",
@@ -2364,23 +2381,6 @@
     "fum": 0.0
    },
    "adp": 606.8
-  },
-  {
-   "name": "Jaydn Ott",
-   "team": "KC",
-   "pos": "RB",
-   "stats": {
-    "pass_yd": 0.0,
-    "pass_td": 0.0,
-    "pass_int": 0.0,
-    "rush_yd": 63.0,
-    "rush_td": 0.0,
-    "rec": 3.0,
-    "rec_yd": 19.0,
-    "rec_td": 0.0,
-    "fum": 0.0
-   },
-   "adp": 526.7
   },
   {
    "name": "Puka Nacua",
