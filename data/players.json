@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "source": "Sleeper API 2026 season projections, half PPR ADP",
  "players": [
   {
@@ -1754,23 +1754,6 @@
    "adp": 226.4
   },
   {
-   "name": "Jaydon Blue",
-   "team": "PHI",
-   "pos": "RB",
-   "stats": {
-    "pass_yd": 0.0,
-    "pass_td": 0.0,
-    "pass_int": 0.0,
-    "rush_yd": 289.0,
-    "rush_td": 2.0,
-    "rec": 9.0,
-    "rec_yd": 67.0,
-    "rec_td": 0.0,
-    "fum": 0.0
-   },
-   "adp": 233.1
-  },
-  {
    "name": "James Conner",
    "team": "ARI",
    "pos": "RB",
@@ -2381,6 +2364,23 @@
     "fum": 0.0
    },
    "adp": 606.8
+  },
+  {
+   "name": "Jaydn Ott",
+   "team": "KC",
+   "pos": "RB",
+   "stats": {
+    "pass_yd": 0.0,
+    "pass_td": 0.0,
+    "pass_int": 0.0,
+    "rush_yd": 63.0,
+    "rush_td": 0.0,
+    "rec": 3.0,
+    "rec_yd": 19.0,
+    "rec_td": 0.0,
+    "fum": 0.0
+   },
+   "adp": 526.7
   },
   {
    "name": "Puka Nacua",
