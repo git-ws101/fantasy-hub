@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:37:28.170367Z",
+ "generated": "2026-12-16T19:45:09.109828Z",
  "slug": "blitz",
  "league_name": "Blitz: The Fantasy League",
  "seasons": [
@@ -18,7 +18,7 @@
   {
    "season": "2026",
    "num_teams": 12,
-   "status": "in_season",
+   "status": "post_season",
    "waiver_budget": 100
   }
  ],
