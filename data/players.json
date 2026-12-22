@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "source": "Sleeper API 2026 season projections, half PPR ADP",
  "players": [
   {
@@ -3896,6 +3896,23 @@
    "adp": 229.1
   },
   {
+   "name": "Darius Slayton",
+   "team": "MIN",
+   "pos": "WR",
+   "stats": {
+    "pass_yd": 0.0,
+    "pass_td": 0.0,
+    "pass_int": 0.0,
+    "rush_yd": 0.0,
+    "rush_td": 0.0,
+    "rec": 26.0,
+    "rec_yd": 383.0,
+    "rec_td": 2.0,
+    "fum": 0.0
+   },
+   "adp": 668.0
+  },
+  {
    "name": "Jack Bech",
    "team": "LV",
    "pos": "WR",
@@ -4574,23 +4591,6 @@
     "fum": 0.0
    },
    "adp": 686.3
-  },
-  {
-   "name": "Savion Williams",
-   "team": "GB",
-   "pos": "WR",
-   "stats": {
-    "pass_yd": 0.0,
-    "pass_td": 0.0,
-    "pass_int": 0.0,
-    "rush_yd": 42.0,
-    "rush_td": 0.0,
-    "rec": 10.0,
-    "rec_yd": 118.0,
-    "rec_td": 1.0,
-    "fum": 0.0
-   },
-   "adp": 678.8
   },
   {
    "name": "Trey McBride",
