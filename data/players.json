@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "source": "Sleeper API 2026 season projections, half PPR ADP",
  "players": [
   {
@@ -3573,6 +3573,23 @@
    "adp": 200.9
   },
   {
+   "name": "Jauan Jennings",
+   "team": "WAS",
+   "pos": "WR",
+   "stats": {
+    "pass_yd": 0.0,
+    "pass_td": 0.0,
+    "pass_int": 0.0,
+    "rush_yd": 0.0,
+    "rush_td": 0.0,
+    "rec": 39.0,
+    "rec_yd": 487.0,
+    "rec_td": 3.0,
+    "fum": 0.0
+   },
+   "adp": 230.8
+  },
+  {
    "name": "Keenan Allen",
    "team": "SF",
    "pos": "WR",
@@ -4574,23 +4591,6 @@
     "fum": 0.0
    },
    "adp": 686.4
-  },
-  {
-   "name": "Jalen Royals",
-   "team": "KC",
-   "pos": "WR",
-   "stats": {
-    "pass_yd": 0.0,
-    "pass_td": 0.0,
-    "pass_int": 0.0,
-    "rush_yd": 6.0,
-    "rush_td": 0.0,
-    "rec": 13.0,
-    "rec_yd": 143.0,
-    "rec_td": 1.0,
-    "fum": 0.0
-   },
-   "adp": 686.3
   },
   {
    "name": "Trey McBride",
