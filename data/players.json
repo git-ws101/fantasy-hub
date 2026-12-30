@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "source": "Sleeper API 2026 season projections, half PPR ADP",
  "players": [
   {
@@ -5359,7 +5359,7 @@
   },
   {
    "name": "Justin Joly",
-   "team": "MIA",
+   "team": "TEN",
    "pos": "TE",
    "stats": {
     "pass_yd": 0.0,
